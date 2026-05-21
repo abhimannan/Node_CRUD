@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This is the students information</h1>
+    <div>
+        <% for(let info of data) { %>
+            <p>name : <%= info.name %></p>
+            <p>age : <%= info.age %></p>
+            <p>course : <%= info.course %></p>
+            <form method="POST" action="/delete/<%= info._id %>?_method=DELETE">
+                <button type="submit">Delete</button>
+            </form>
+        <% } %>
+    </div>
+</body>
+</html>

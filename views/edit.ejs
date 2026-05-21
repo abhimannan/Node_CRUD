@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Edit the data here</h2>
+    <% for(let i of data) { %>
+        <form method="POST" action="/edit/<%= i._id %>?_method=PATCH">
+        
+        <input type="text" value=<%= i.name %> name="name">
+        <input type="text" value=<%= i.age %> name="age">
+        
+        <button type="submit">Edit the data</button>
+
+    </form>
+    <% } %>
+    
+    
+</body>
+</html>
